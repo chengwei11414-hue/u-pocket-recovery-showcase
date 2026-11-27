@@ -2,9 +2,17 @@
 
 移动机器人在狭窄的 U 型区域内前后挪位，转向指定出口，然后停稳。项目源自机器人在两张病床之间卡住的场景，重点是带着指令延迟和制动拖尾把方向转对。
 
-![四条 U 型区域仿真回放，显示左偏、右偏、背向和靠封闭端起步，均在 U 内对准出口并停稳](media/u-pocket-simulation.gif)
+## 真机与 RViz
+
+在人工标定的虚拟墙 U 内手动启动后，机器人从背对出口的位置起步，挪位、转向并在 U 内停稳。双画面按原速播放，左侧是真机实拍，右侧是同一轮测试的 RViz 录屏。
+
+[![虚拟墙 U 内对准出口并停稳的双画面演示封面](media/u-pocket-field-poster.png)](media/u-pocket-field-demo.mp4?raw=true)
+
+[下载双画面对照（27 秒）](media/u-pocket-field-demo.mp4?raw=true) · [真机实拍](media/u-pocket-field-robot.mp4?raw=true) · [RViz 录屏](media/u-pocket-field-rviz.mp4?raw=true) · [录制清单](docs/recording-guide.md)
 
 ## 仿真案例
+
+![四条 U 型区域仿真回放，显示左偏、右偏、背向和靠封闭端起步，均在 U 内对准出口并停稳](media/u-pocket-simulation.gif)
 
 图中四条轨迹来自最终策略和运行时在合成 U 型场景中的闭环回放。青色轮廓是车身，青线是行驶轨迹，绿色虚线与箭头标出开口和朝外方向。动画以 3 倍速播放，表中是仿真耗时。
 
@@ -55,10 +63,6 @@ print("Normalized turn proposal:", proposal)
 print("Reposition scores:", scores.shape)
 print("Top-ranked v, w (m/s, rad/s):", REPOSITION_ACTIONS[int(scores.argmax())])
 ```
-
-## 真机与 RViz
-
-真机验证在人工标定的虚拟墙 U 内进行。手动启动后，机器人需要留在 U 内对准出口并停稳。真机实拍和同一次测试的 RViz 录屏将在录制后补充。 [录制清单](docs/recording-guide.md)
 
 ## 下一阶段
 
