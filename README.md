@@ -6,7 +6,17 @@
 
 在人工标定的虚拟墙 U 内手动启动后，机器人从背对出口的位置起步，挪位、转向并在 U 内停稳。双画面按原速播放，左侧是真机实拍，右侧是同一轮测试的 RViz 录屏。
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="media/u-pocket-field-poster.png">
+  <img src="media/u-pocket-field-preview.webp" alt="真机与 RViz 双画面，机器人转向出口并在虚拟墙 U 内停稳">
+</picture>
+
+<details>
+<summary>播放完整版（可开启声音）</summary>
+
 https://github.com/user-attachments/assets/8a67ac1d-eca4-424f-99f4-52dd22e4733e
+
+</details>
 
 [下载双画面对照（27 秒）](media/u-pocket-field-demo.mp4?raw=true) · [真机实拍](media/u-pocket-field-robot.mp4?raw=true) · [RViz 录屏](media/u-pocket-field-rviz.mp4?raw=true) · [录制清单](docs/recording-guide.md)
 
